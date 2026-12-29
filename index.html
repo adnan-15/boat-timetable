@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nadipaar Boat Times</title>
+  <meta name="theme-color" content="#0b4f6c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Nadipaar Boat Times</h1>
+    <div id="stops" role="alert"></div>
+    <label for="jetty">Your jetty</label>
+    <select id="jetty"></select>
+    <p id="saved" role="status">Loading…</p>
+    <h2>Next three boats</h2>
+    <ol id="boats" aria-live="polite"></ol>
+    <h2>Notices</h2>
+    <p id="checked"></p>
+    <ul id="notices"></ul>
+    <button id="clear" type="button">Remove saved data</button>
+  </main>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

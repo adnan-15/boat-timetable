@@ -1,0 +1,23 @@
+[
+ {
+  "id": 1,
+  "level": "info",
+  "posted": "2026-12-01T09:00:00+05:30",
+  "ends": "2027-02-28",
+  "text": "Winter timetable is now running."
+ },
+ {
+  "id": 2,
+  "level": "warning",
+  "posted": "2026-12-09T17:40:00+05:30",
+  "ends": "2026-12-12",
+  "text": "Low water at Dholpur Char. Boats may be up to 20 minutes late."
+ },
+ {
+  "id": 3,
+  "level": "stop",
+  "posted": "2026-12-10T05:10:00+05:30",
+  "ends": "2026-12-10",
+  "text": "Thick fog. No boats on route D before 09:00 today."
+ }
+]
